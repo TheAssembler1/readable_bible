@@ -2,7 +2,16 @@
 
 The Readable Bible: all 66 books, shortened to their key parts and laid out in LaTeX, with family trees, maps and charts in place of long lists.
 
-The text is the Berean Standard Bible (public domain, [berean.bible](https://berean.bible)), shortened.
+The text is adapted from the Berean Standard Bible (public domain, [berean.bible](https://berean.bible)): many verses are left out and some are shortened. It is not an official edition of that translation.
+
+## Read it on a Kindle or phone
+
+The e-books are called *The Uncluttered Bible*, by The Assembler. They are free:
+
+- [Old Testament](https://github.com/TheAssembler1/readable_bible/raw/main/ebooks/uncluttered-bible-old-testament.epub) (EPUB, 3 MB)
+- [New Testament](https://github.com/TheAssembler1/readable_bible/raw/main/ebooks/uncluttered-bible-new-testament.epub) (EPUB, 1 MB)
+
+For a Kindle, download a file and share it to the Kindle app, or upload it at [amazon.com/sendtokindle](https://www.amazon.com/sendtokindle). Other e-book apps open the files directly.
 
 ## Building a book
 
