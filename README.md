@@ -45,7 +45,7 @@ To use Overleaf, zip one book's folder and choose New project > Existing project
 16. [Nehemiah](16-nehemiah/)
 17. [Esther](17-esther/)
 18. [Job](18-job/)
-19. [Psalm](19-psalms/)
+19. [Psalms](19-psalms/)
 20. [Proverbs](20-proverbs/)
 21. [Ecclesiastes](21-ecclesiastes/)
 22. [Song of Songs](22-song-of-songs/)
