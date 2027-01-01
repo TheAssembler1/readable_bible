@@ -1,0 +1,18 @@
+% The Readable Bible: Philemon
+% In Overleaf: New project > Existing project (.zip), then Recompile (pdfLaTeX).
+% Text: Berean Standard Bible, public domain (berean.bible), complete.
+\documentclass[11pt]{article}
+\usepackage{style/readable}
+\thisbook{Philemon}
+\def\tocref#1{} % one chapter and a few pages, so no contents list
+\hypersetup{pdftitle={The Readable Bible: Philemon}}
+\begin{document}
+\input{front/cover}
+\setcounter{page}{2}
+\input{front/before}
+\input{figures/letters}
+
+\input{chapters/01-you-have-refreshed-the-saints}
+\input{chapters/02-no-longer-as-a-slave}
+\input{chapters/03-charge-it-to-my-account}
+\end{document}

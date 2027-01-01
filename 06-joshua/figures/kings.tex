@@ -1,0 +1,8 @@
+\begin{picturebox}{Thirty-one kings west of the Jordan}{The kings named in the chapters before are in red. East of the Jordan, Moses had already defeated two: Sihon and Og.}
+\begin{tikzpicture}[x=26mm,y=-5.6mm,font=\sffamily\scriptsize]
+\foreach \n/\c [count=\i from 0] in {Jericho/clay,Ai/clay,Jerusalem/clay,Hebron/clay,Jarmuth/clay,Lachish/clay,Eglon/clay,Gezer/clay,Debir/clay,Geder/quiet,Hormah/quiet,Arad/quiet,Libnah/clay,Adullam/quiet,Makkedah/clay,Bethel/quiet,Tappuah/quiet,Hepher/quiet,Aphek/quiet,Lasharon/quiet,Madon/clay,Hazor/clay,Shimron-meron/clay,Achshaph/clay,Taanach/quiet,Megiddo/quiet,Kedesh/quiet,Jokneam/quiet,Dor/quiet,Goiim/quiet,Tirzah/quiet}{
+ \pgfmathtruncatemacro{\r}{int(\i/5)}\pgfmathtruncatemacro{\q}{mod(\i,5)}
+ \pgfmathsetmacro{\s}{\i==30?2:\q}
+ \node[draw=\c!55,fill=\c!12!white,text=\c!85!black,rounded corners=2.5pt,minimum width=24.5mm,minimum height=4.6mm,inner sep=0pt]at(\s,\r){\n};}
+\end{tikzpicture}
+\end{picturebox}

@@ -1,0 +1,17 @@
+% The Readable Bible: Obadiah
+% In Overleaf: New project > Existing project (.zip), then Recompile (pdfLaTeX).
+% Text: Berean Standard Bible, public domain (berean.bible), shortened.
+\documentclass[11pt]{article}
+\usepackage{style/readable}
+\thisbook{Obadiah}
+\def\tocref#1{} % one chapter and a few pages, so no contents list
+\hypersetup{pdftitle={The Readable Bible: Obadiah}}
+\begin{document}
+\input{front/cover}
+\setcounter{page}{2}
+\input{front/before}
+
+\input{chapters/01-i-will-bring-you-down}
+\input{chapters/02-you-stood-aloof}
+\input{chapters/03-as-you-have-done}
+\end{document}

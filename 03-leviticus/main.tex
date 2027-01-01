@@ -1,0 +1,54 @@
+% The Readable Bible: Leviticus
+% In Overleaf: New project > Existing project (.zip), then Recompile (pdfLaTeX).
+% Text: Berean Standard Bible, public domain (berean.bible), shortened.
+\documentclass[11pt]{article}
+\usepackage{style/readable}
+\thisbook{Leviticus}
+\hypersetup{pdftitle={The Readable Bible: Leviticus}}
+\begin{document}
+\input{front/cover}
+\setcounter{page}{2}
+\input{front/before}
+\bookcontents
+\clearpage
+
+\bookpart{1}{Offerings}{1--7}
+\input{chapters/01-the-burnt-offering}
+\input{chapters/02-the-grain-offering}
+\input{chapters/03-the-peace-offering}
+\input{chapters/04-the-sin-offering}
+\input{chapters/05-the-guilt-offering}
+\input{chapters/06-rules-for-the-altar}
+
+\bookpart{2}{The priests}{8--10}
+\input{chapters/07-aaron-is-ordained}
+\input{chapters/08-fire-on-the-altar}
+\input{chapters/09-nadab-and-abihu}
+
+\bookpart{3}{Clean and unclean}{11--16}
+\input{chapters/10-what-may-be-eaten}
+\input{chapters/11-after-childbirth}
+\input{chapters/12-skin-disease}
+\input{chapters/13-made-clean-again}
+\input{chapters/14-bodily-discharges}
+\input{chapters/15-the-day-of-atonement}
+
+\bookpart{4}{Holy living}{17--22}
+\input{chapters/16-the-life-is-in-the-blood}
+\input{chapters/17-forbidden-sexual-relations}
+\input{chapters/18-love-your-neighbor}
+\input{chapters/19-the-penalties}
+\input{chapters/20-rules-for-the-priests}
+\input{chapters/21-offerings-fit-for-god}
+
+\bookpart{5}{Holy times}{23--27}
+\input{chapters/22-the-feasts}
+\input{chapters/23-lamps-and-bread}
+\input{chapters/24-the-man-who-cursed-god}
+\input{chapters/25-the-sabbath-year-and-the-jubilee}
+\input{chapters/26-land-and-freedom}
+\input{chapters/27-if-you-obey}
+\input{chapters/28-if-you-refuse}
+\input{chapters/29-the-covenant-remembered}
+\input{chapters/30-vows-and-gifts}
+\end{document}

@@ -1,0 +1,18 @@
+% The Readable Bible: Jude
+% In Overleaf: New project > Existing project (.zip), then Recompile (pdfLaTeX).
+% Text: Berean Standard Bible, public domain (berean.bible), complete.
+\documentclass[11pt]{article}
+\usepackage{style/readable}
+\thisbook{Jude}
+\def\tocref#1{} % one chapter and a few pages, so no contents list
+\hypersetup{pdftitle={The Readable Bible: Jude}}
+\begin{document}
+\input{front/cover}
+\setcounter{page}{2}
+\input{front/before}
+
+\input{chapters/01-called-loved-and-kept}
+\input{chapters/02-contend-for-the-faith}
+\input{chapters/03-clouds-without-water}
+\input{chapters/04-keep-yourselves-in-god-s-love}
+\end{document}

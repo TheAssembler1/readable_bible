@@ -1,0 +1,11 @@
+\begin{picturebox}{The year of feasts}{Five of the feasts have fixed dates. Two are counted from the first harvest.}
+\begin{tikzpicture}[x=10.6mm,font=\sffamily\scriptsize]
+\foreach \m in {1,...,12}{\fill[sand](\m-.97,-3mm)rectangle(\m-.03,3mm);\node[text=quiet]at(\m-.5,0){\m};}
+\fill[gold!55](.03,-3mm)rectangle(.97,3mm);\node[text=ink,font=\sffamily\bfseries\scriptsize]at(.5,0){1};
+\fill[gold!55](6.03,-3mm)rectangle(6.97,3mm);\node[text=ink,font=\sffamily\bfseries\scriptsize]at(6.5,0){7};
+\node[text=quiet,anchor=west]at(9,-6mm){Months of the year};
+\node[anchor=north west,align=left,inner sep=0pt]at(0,-10mm){\textbf{\color{clay}Month 1}\\[2pt]\textbf{Day 14}\enspace Passover\\\textbf{Day 15}\enspace Unleavened Bread, for seven days\\[4pt]\textbf{\color{clay}At the harvest}\\[2pt]\textbf{Day after a Sabbath}\enspace the first sheaf is waved\\\textbf{Fifty days later}\enspace two loaves of new bread};
+\node[anchor=north west,align=left,inner sep=0pt]at(6.03,-10mm){\textbf{\color{clay}Month 7}\\[2pt]\textbf{Day 1}\enspace Trumpets\\\textbf{Day 10}\enspace The Day of Atonement\\\textbf{Day 15}\enspace Tabernacles, for seven days\\\textbf{Day 22}\enspace A last day of assembly};
+\draw[line,line width=.7pt](.03,-3mm)--(.03,-9mm)(6.03,-3mm)--(6.03,-9mm);
+\end{tikzpicture}
+\end{picturebox}

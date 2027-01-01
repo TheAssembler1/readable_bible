@@ -1,0 +1,50 @@
+\begin{picturebox}{David's line, from king to captive}{Read each row from left to right, father to son. Jeconiah, in red, is taken captive. The blue names come after him.}
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\scriptsize,
+  k/.style={draw=line,fill=sand,line width=.7pt,rounded corners=3pt,minimum width=19mm,minimum height=6mm,inner sep=1.5pt},
+  m/.style={k,fill=night,draw=night,text=white,font=\sffamily\bfseries\scriptsize},c/.style={m,fill=clay,draw=clay},aft/.style={k,fill=sky!18,draw=sky!50},
+  e/.style={draw=quiet!70,line width=.7pt}]
+\node[m](n00)at(0.0,0){David};
+\node[k](n01)at(22.6,0){Solomon};
+\draw[e](n00)--(n01);
+\node[k](n02)at(45.2,0){Rehoboam};
+\draw[e](n01)--(n02);
+\node[k](n03)at(67.8,0){Abijah};
+\draw[e](n02)--(n03);
+\node[k](n04)at(90.4,0){Asa};
+\draw[e](n03)--(n04);
+\node[k](n05)at(113.0,0){Jehoshaphat};
+\draw[e](n04)--(n05);
+\node[k](n10)at(0.0,-9){Joram};
+\node[k](n11)at(22.6,-9){Ahaziah};
+\draw[e](n10)--(n11);
+\node[k](n12)at(45.2,-9){Joash};
+\draw[e](n11)--(n12);
+\node[k](n13)at(67.8,-9){Amaziah};
+\draw[e](n12)--(n13);
+\node[k](n14)at(90.4,-9){Azariah};
+\draw[e](n13)--(n14);
+\node[k](n15)at(113.0,-9){Jotham};
+\draw[e](n14)--(n15);
+\draw[e](n05.south)--(113.0,-4.5)-|(n10.north);
+\node[k](n20)at(0.0,-18){Ahaz};
+\node[k](n21)at(22.6,-18){Hezekiah};
+\draw[e](n20)--(n21);
+\node[k](n22)at(45.2,-18){Manasseh};
+\draw[e](n21)--(n22);
+\node[k](n23)at(67.8,-18){Amon};
+\draw[e](n22)--(n23);
+\node[k](n24)at(90.4,-18){Josiah};
+\draw[e](n23)--(n24);
+\node[k](n25)at(113.0,-18){Jehoiakim};
+\draw[e](n24)--(n25);
+\draw[e](n15.south)--(113.0,-13.5)-|(n20.north);
+\node[c](n30)at(0.0,-27){Jeconiah};
+\node[aft](n31)at(22.6,-27){Pedaiah};
+\draw[e](n30)--(n31);
+\node[aft](n32)at(45.2,-27){Zerubbabel};
+\draw[e](n31)--(n32);
+\draw[e](n25.south)--(113.0,-22.5)-|(n30.north);
+\node[aft,minimum width=55mm](z)at(90.4,-27){his family goes on to Anani and his brothers};
+\draw[e](n32)--(z);
+\end{tikzpicture}
+\end{picturebox}

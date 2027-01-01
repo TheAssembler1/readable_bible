@@ -1,0 +1,69 @@
+% The Readable Bible: Revelation
+% In Overleaf: New project > Existing project (.zip), then Recompile (pdfLaTeX).
+% Text: Berean Standard Bible, public domain (berean.bible), shortened.
+\documentclass[11pt]{article}
+\usepackage{style/readable}
+\thisbook{Revelation}
+\hypersetup{pdftitle={The Readable Bible: Revelation}}
+\begin{document}
+\input{front/cover}
+\setcounter{page}{2}
+\input{front/before}
+\bookcontents
+\input{figures/sevens}
+
+\bookpart{1}{Letters to seven churches}{1--3}
+\input{chapters/01-what-must-soon-come-to-pass}
+\input{chapters/02-john-s-vision-on-patmos}
+\input{chapters/03-ephesus-your-first-love}
+\input{chapters/04-smyrna-do-not-fear}
+\input{chapters/05-pergamum-the-hidden-manna}
+\input{chapters/06-thyatira-hold-fast}
+\input{chapters/07-sardis-wake-up}
+\input{chapters/08-philadelphia-an-open-door}
+\input{chapters/09-laodicea-neither-cold-nor-hot}
+
+\bookpart{2}{The seven seals}{4--7}
+\input{chapters/10-the-throne-in-heaven}
+\input{chapters/11-worthy-is-the-lamb}
+\input{chapters/12-the-four-horses}
+\input{chapters/13-the-fifth-and-sixth-seals}
+\input{chapters/14-the-144-000}
+\input{chapters/15-a-multitude-too-large-to-count}
+
+\bookpart{3}{The seven trumpets}{8--11}
+\input{chapters/16-silence-in-heaven}
+\input{chapters/17-the-first-four-trumpets}
+\input{chapters/18-the-fifth-trumpet-locusts}
+\input{chapters/19-the-sixth-trumpet-the-four-angels}
+\input{chapters/20-the-small-scroll}
+\input{chapters/21-the-two-witnesses}
+\input{chapters/22-the-seventh-trumpet}
+
+\addtocontents{toc}{\protect\columnbreak}
+
+\bookpart{4}{The dragon and the beasts}{12--14}
+\input{chapters/23-the-woman-and-the-dragon}
+\input{chapters/24-the-beast-from-the-sea}
+\input{chapters/25-the-beast-from-the-earth}
+\input{chapters/26-the-lamb-on-mount-zion}
+\input{chapters/27-the-harvest-of-the-earth}
+
+\bookpart{5}{The seven bowls}{15--18}
+\input{chapters/28-the-song-of-moses-and-the-lamb}
+\input{chapters/29-the-first-five-bowls}
+\input{chapters/30-armageddon-and-the-seventh-bowl}
+\input{chapters/31-the-woman-on-the-scarlet-beast}
+\input{chapters/32-fallen-is-babylon-the-great}
+\input{chapters/33-in-a-single-hour}
+
+\bookpart{6}{The new Jerusalem}{19--22}
+\input{chapters/34-the-marriage-of-the-lamb}
+\input{chapters/35-the-rider-on-the-white-horse}
+\input{chapters/36-the-thousand-years}
+\input{chapters/37-the-great-white-throne}
+\input{chapters/38-a-new-heaven-and-earth}
+\input{chapters/39-the-new-jerusalem}
+\input{chapters/40-the-river-of-life}
+\input{chapters/41-i-am-coming-soon}
+\end{document}

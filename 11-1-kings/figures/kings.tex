@@ -1,0 +1,45 @@
+% Years count from the split. A bar runs from one king's start to the next one's, using the "in the ... year of" lines.
+\begin{picturebox}{Judah keeps one family, Israel keeps losing its kings}{Years since the split. Reigns are as the Bible counts them, part years as whole, so some bars are shorter.}
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\scriptsize]
+\draw[line](0.00,-14)--(0.00,14);\node[fill=white,text=quiet,inner sep=1pt,font=\sffamily\tiny]at(0.00,0){0};
+\draw[line](16.20,-14)--(16.20,14);\node[fill=white,text=quiet,inner sep=1pt,font=\sffamily\tiny]at(16.20,0){10};
+\draw[line](32.40,-14)--(32.40,14);\node[fill=white,text=quiet,inner sep=1pt,font=\sffamily\tiny]at(32.40,0){20};
+\draw[line](48.60,-14)--(48.60,14);\node[fill=white,text=quiet,inner sep=1pt,font=\sffamily\tiny]at(48.60,0){30};
+\draw[line](64.80,-14)--(64.80,14);\node[fill=white,text=quiet,inner sep=1pt,font=\sffamily\tiny]at(64.80,0){40};
+\draw[line](81.00,-14)--(81.00,14);\node[fill=white,text=quiet,inner sep=1pt,font=\sffamily\tiny]at(81.00,0){50};
+\draw[line](97.20,-14)--(97.20,14);\node[fill=white,text=quiet,inner sep=1pt,font=\sffamily\tiny]at(97.20,0){60};
+\draw[line](113.40,-14)--(113.40,14);\node[fill=white,text=quiet,inner sep=1pt,font=\sffamily\tiny]at(113.40,0){70};
+\draw[line](129.60,-14)--(129.60,14);\node[fill=white,text=quiet,inner sep=1pt,font=\sffamily\tiny]at(129.60,0){80};
+\begin{scope}\clip(-1,-30)rectangle(129.60,30);
+\filldraw[fill=sky,draw=white,line width=.8pt](0.00,3)rectangle(27.54,11);
+\node[text=white,align=center]at(13.77,7.0){\textbf{Rehoboam}\\[-1pt]17 years};
+\filldraw[fill=sky,draw=white,line width=.8pt](27.54,3)rectangle(30.78,11);
+\filldraw[fill=sky,draw=white,line width=.8pt](30.78,3)rectangle(95.58,11);
+\node[text=white,align=center]at(63.18,7.0){\textbf{Asa}\\[-1pt]41 years};
+\filldraw[fill=sky,draw=white,line width=.8pt](95.58,3)rectangle(136.08,11);
+\node[text=white,align=center]at(112.59,7.0){\textbf{Jehoshaphat}\\[-1pt]25 years};
+\filldraw[fill=sage,draw=white,line width=.8pt](0.00,-11)rectangle(32.40,-3);
+\node[text=white,align=center]at(16.20,-7.0){\textbf{Jeroboam}\\[-1pt]22 years};
+\filldraw[fill=sage,draw=white,line width=.8pt](32.40,-11)rectangle(34.02,-3);
+\filldraw[fill=sage,draw=white,line width=.8pt](34.02,-11)rectangle(71.28,-3);
+\node[text=white,align=center]at(52.65,-7.0){\textbf{Baasha}\\[-1pt]24 years};
+\filldraw[fill=sage,draw=white,line width=.8pt](71.28,-11)rectangle(72.90,-3);
+\filldraw[fill=sage,draw=white,line width=.8pt](72.90,-11)rectangle(90.72,-3);
+\node[text=white,align=center]at(81.81,-7.0){\textbf{Omri}\\[-1pt]12 years};
+\filldraw[fill=clay,draw=white,line width=.8pt](90.72,-11)rectangle(121.50,-3);
+\node[text=white,align=center]at(106.11,-7.0){\textbf{Ahab}\\[-1pt]22 years};
+\filldraw[fill=sage,draw=white,line width=.8pt](121.50,-11)rectangle(124.74,-3);
+\end{scope}
+\draw[quiet,line width=.4pt](29.16,11)--++(0,2.6)node[anchor=south,align=center,inner sep=.6mm,text=ink]{\textbf{Abijam}\\[-1pt]3 years};
+\draw[quiet,line width=.4pt](33.21,-11)--++(0,-2.6)node[anchor=north,align=center,inner sep=.6mm,text=ink]{\textbf{Nadab}\\[-1pt]2 years};
+\draw[quiet,line width=.4pt](72.09,-11)--++(-6,-2.6)node[anchor=north,align=center,inner sep=.6mm,text=ink]{\textbf{Elah}\\[-1pt]2 years};
+\draw[quiet,line width=.4pt](72.90,-11)--++(6,-2.6)node[anchor=north,align=center,inner sep=.6mm,text=ink]{\textbf{Zimri}\\[-1pt]7 days};
+\draw[quiet,line width=.4pt](123.12,-11)--++(0,-2.6)node[anchor=north,align=center,inner sep=.6mm,text=ink]{\textbf{Ahaziah}\\[-1pt]2 years};
+\node[anchor=east,text=sky,font=\sffamily\bfseries\footnotesize,rotate=90,anchor=south]at(-1.5,7){Judah};
+\node[text=sage,font=\sffamily\bfseries\footnotesize,rotate=90,anchor=south]at(-1.5,-7){Israel};
+\draw[gold,line width=.8pt](0.65,20.8)--(0.65,22)--(129.60,22);\node[text=quiet,anchor=south,inner sep=.8mm,font=\sffamily\tiny]at(64.80,22){the family of David};
+\draw[gold,line width=.8pt](0.65,-21.3)--(0.65,-22.5)--(33.37,-22.5)--(33.37,-21.3);\node[text=quiet,anchor=north,inner sep=.8mm,font=\sffamily\tiny]at(17.01,-22.5){the family of Jeroboam, killed by Baasha};
+\draw[gold,line width=.8pt](34.67,-21.3)--(34.67,-22.5)--(72.25,-22.5)--(72.25,-21.3);\node[text=quiet,anchor=north,inner sep=.8mm,font=\sffamily\tiny]at(53.46,-22.5){the family of Baasha, killed by Zimri};
+\draw[gold,line width=.8pt](73.55,-21.3)--(73.55,-22.5)--(128.95,-22.5)--(128.95,-21.3);\node[text=quiet,anchor=north,inner sep=.8mm,font=\sffamily\tiny]at(101.25,-22.5){the family of Omri};
+\end{tikzpicture}
+\end{picturebox}

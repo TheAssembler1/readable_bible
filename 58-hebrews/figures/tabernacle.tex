@@ -1,0 +1,23 @@
+\begin{picturebox}{The two rooms of the tabernacle}{Seen from above, with what Hebrews 9 puts in each room. Where each thing stands inside its room is a guess.}
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\scriptsize,lb/.style={align=center,inner sep=1mm}]
+\fill[gold!30](0,5)rectangle(52,38);\fill[sand](52,5)rectangle(124,38);
+\draw[gold!80!black,line width=1.6pt](124,5)--(0,5)--(0,38)--(124,38);
+\draw[clay,line width=1.4pt](52,5)--(52,38);
+\draw[clay,line width=1.4pt,dash pattern=on 3pt off 1.5pt](124,5)--(124,38);
+% the Most Holy Place
+\fill[gold!85!black](12,26)rectangle(24,33);
+\node[lb,anchor=north]at(18,25.5){\textbf{Ark of the covenant}\\Inside: the jar of manna,\\Aaron’s staff and the\\stone tablets. Above:\\the cherubim};
+\fill[gold!85!black](41.5,27)rectangle(46.5,32);
+\node[lb,anchor=north]at(44,25.5){\textbf{Altar}\\of incense};
+% the Holy Place
+\fill[gold!85!black](72,29.5)circle(2.5);
+\node[lb,anchor=north]at(72,25.5){\textbf{Lampstand}};
+\fill[gold!85!black](97,26.5)rectangle(107,32.5);
+\node[lb,anchor=north]at(102,25.5){\textbf{Table}\\with the bread};
+% labels
+\node[lb,anchor=south]at(26,39){\textbf{Most Holy Place}\\Only the high priest, once a year};
+\node[lb,anchor=south]at(88,39){\textbf{Holy Place}\\The priests, regularly};
+\node[lb,anchor=north,text=clay]at(52,4.5){Second curtain};
+\node[lb,anchor=north east,text=clay]at(125,4.5){Entrance};
+\end{tikzpicture}
+\end{picturebox}

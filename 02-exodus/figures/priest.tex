@@ -1,0 +1,70 @@
+\begin{picturebox}{What the high priest wears}{Each of the twelve stones is engraved with the name of one tribe.}
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\scriptsize,ld/.style={quiet,line width=.5pt},l/.style={anchor=east,align=right,inner sep=1mm}]
+% feet, tunic, robe
+\fill[sand!60!quiet](-5,1.5)ellipse(3 and 1.2);\fill[sand!60!quiet](5,1.5)ellipse(3 and 1.2);
+\fill[sand,draw=line,line width=.6pt](-12,20)--(-13,3)--(13,3)--(12,20)--cycle;
+\fill[sky](-8,66)..controls(-13,65)and(-15,62)..(-20,38)--(-13.5,36.5)--(-11,48)--(-15,15)--(15,15)--(11,48)--(13.5,36.5)--(20,38)..controls(15,62)and(13,65)..(8,66)--cycle;
+\fill[gold!35!sand](-16.6,36)circle(2);\fill[gold!35!sand](16.6,36)circle(2);
+\fill[clay](-13.50,15)circle(.85);
+\fill[gold](-10.80,14.9)--++(-.8,-1.1)--++(1.6,0)--cycle;\fill[gold](-10.80,14.9)circle(.5);
+\fill[clay](-8.10,15)circle(.85);
+\fill[gold](-5.40,14.9)--++(-.8,-1.1)--++(1.6,0)--cycle;\fill[gold](-5.40,14.9)circle(.5);
+\fill[clay](-2.70,15)circle(.85);
+\fill[gold](0.00,14.9)--++(-.8,-1.1)--++(1.6,0)--cycle;\fill[gold](0.00,14.9)circle(.5);
+\fill[clay](2.70,15)circle(.85);
+\fill[gold](5.40,14.9)--++(-.8,-1.1)--++(1.6,0)--cycle;\fill[gold](5.40,14.9)circle(.5);
+\fill[clay](8.10,15)circle(.85);
+\fill[gold](10.80,14.9)--++(-.8,-1.1)--++(1.6,0)--cycle;\fill[gold](10.80,14.9)circle(.5);
+\fill[clay](13.50,15)circle(.85);
+% ephod and its waistband
+\fill[gold!65!sand](-7.5,66.2)--(-9.6,44)--(-10.6,31)--(10.6,31)--(9.6,44)--(7.5,66.2)--(3.5,66.2)--(3.2,62)--(-3.2,62)--(-3.5,66.2)--cycle;
+\foreach \x in{-7,-3.5,0,3.5,7}{\draw[clay!70,line width=.5pt](\x*1.2,43)--(\x*1.42,31);\draw[sky,line width=.5pt](\x*1.2+1.2,43)--(\x*1.42+1.4,31);}
+\fill[clay](-9.8,42)rectangle(9.8,45.5);\draw[gold,line width=.7pt](-9.8,43.75)--(9.8,43.75);
+% breastpiece
+\fill[sand,draw=gold!80!black,line width=.9pt](-4,52)rectangle(4,60.6);
+\draw[gold!80!black,line width=.7pt](-4,60.6)--(-5.6,64.6)(4,60.6)--(5.6,64.6);
+\fill[clay,rounded corners=.3pt](-2.95,58.60)rectangle++(1.5,1.15);
+\fill[gold,rounded corners=.3pt](-0.75,58.60)rectangle++(1.5,1.15);
+\fill[sage,rounded corners=.3pt](1.45,58.60)rectangle++(1.5,1.15);
+\fill[sky!70,rounded corners=.3pt](-2.95,56.85)rectangle++(1.5,1.15);
+\fill[sky,rounded corners=.3pt](-0.75,56.85)rectangle++(1.5,1.15);
+\fill[white,rounded corners=.3pt](1.45,56.85)rectangle++(1.5,1.15);
+\fill[clay!60!gold,rounded corners=.3pt](-2.95,55.10)rectangle++(1.5,1.15);
+\fill[quiet!60,rounded corners=.3pt](-0.75,55.10)rectangle++(1.5,1.15);
+\fill[sky!50!clay,rounded corners=.3pt](1.45,55.10)rectangle++(1.5,1.15);
+\fill[sage!60,rounded corners=.3pt](-2.95,53.35)rectangle++(1.5,1.15);
+\fill[night,rounded corners=.3pt](-0.75,53.35)rectangle++(1.5,1.15);
+\fill[clay!70!night,rounded corners=.3pt](1.45,53.35)rectangle++(1.5,1.15);
+\fill[night](-5.7,65)circle(1.1);\fill[night](5.7,65)circle(1.1);
+% head
+\fill[gold!35!sand](-2.2,64)rectangle(2.2,69);\fill[gold!35!sand](0,73.5)ellipse(4.6 and 5.6);
+\fill[quiet](-4.6,73)..controls(-4.4,63.5)and(4.4,63.5)..(4.6,73)..controls(3,69.8)and(-3,69.8)..(-4.6,73)--cycle;
+\fill[white,draw=line,line width=.6pt](-5.4,76)..controls(-7.5,84.5)and(7.5,84.5)..(5.4,76)..controls(2,77.6)and(-2,77.6)..(-5.4,76)--cycle;
+\draw[line,line width=.6pt](-5.8,78.8)..controls(-1,79.5)and(2,81)..(4,82);
+\fill[gold,draw=gold!70!black,line width=.4pt,rounded corners=.4pt](-3.4,76.1)rectangle(3.4,78.1);
+% labels
+\draw[ld](-3.4,77)--(-22,79);\node[l]at(-22,79){\textbf{Gold plate} on a blue cord:\\HOLY TO THE LORD};
+\draw[ld](-6.8,65)--(-22,67);\node[l]at(-22,67){\textbf{Two onyx stones},\\six tribes’ names on each};
+\draw[ld](-9.8,43.7)--(-24,54);\node[l]at(-24,54){\textbf{Ephod} and waistband, in gold,\\blue, purple and scarlet};
+\draw[ld](-12.5,28)--(-24,31);\node[l]at(-24,31){\textbf{Robe}, all in blue};
+\draw[ld](-14.4,14.6)--(-24,17);\node[l]at(-24,17){\textbf{Gold bells and pomegranates},\\so he is heard going in and out};
+\draw[ld](5.4,80)--(22,80);\node[anchor=west,inner sep=1mm]at(22,80){\textbf{Turban} of fine linen};
+\draw[ld](12.4,8)--(24,8);\node[anchor=west,inner sep=1mm]at(24,8){\textbf{Tunic} of fine linen, with a sash};
+% breastpiece, enlarged
+\draw[ld](4,60.4)--(31,70.5)(4,52)--(31,22.5);
+\fill[sand,draw=gold!80!black,line width=1.2pt,rounded corners=2pt](31,22.5)rectangle(73,70.5);
+\fill[clay,draw=gold!80!black,line width=1pt,rounded corners=1.5pt](34,62.0)rectangle++(10,5);\node[anchor=base,inner sep=0]at(39,59.1){ruby};
+\fill[gold,draw=gold!80!black,line width=1pt,rounded corners=1.5pt](47,62.0)rectangle++(10,5);\node[anchor=base,inner sep=0]at(52,59.1){topaz};
+\fill[sage,draw=gold!80!black,line width=1pt,rounded corners=1.5pt](60,62.0)rectangle++(10,5);\node[anchor=base,inner sep=0]at(65,59.1){emerald};
+\fill[sky!70,draw=gold!80!black,line width=1pt,rounded corners=1.5pt](34,51.5)rectangle++(10,5);\node[anchor=base,inner sep=0]at(39,48.6){turquoise};
+\fill[sky,draw=gold!80!black,line width=1pt,rounded corners=1.5pt](47,51.5)rectangle++(10,5);\node[anchor=base,inner sep=0]at(52,48.6){sapphire};
+\fill[white,draw=gold!80!black,line width=1pt,rounded corners=1.5pt](60,51.5)rectangle++(10,5);\node[anchor=base,inner sep=0]at(65,48.6){diamond};
+\fill[clay!60!gold,draw=gold!80!black,line width=1pt,rounded corners=1.5pt](34,41.0)rectangle++(10,5);\node[anchor=base,inner sep=0]at(39,38.1){jacinth};
+\fill[quiet!60,draw=gold!80!black,line width=1pt,rounded corners=1.5pt](47,41.0)rectangle++(10,5);\node[anchor=base,inner sep=0]at(52,38.1){agate};
+\fill[sky!50!clay,draw=gold!80!black,line width=1pt,rounded corners=1.5pt](60,41.0)rectangle++(10,5);\node[anchor=base,inner sep=0]at(65,38.1){amethyst};
+\fill[sage!60,draw=gold!80!black,line width=1pt,rounded corners=1.5pt](34,30.5)rectangle++(10,5);\node[anchor=base,inner sep=0]at(39,27.6){beryl};
+\fill[night,draw=gold!80!black,line width=1pt,rounded corners=1.5pt](47,30.5)rectangle++(10,5);\node[anchor=base,inner sep=0]at(52,27.6){onyx};
+\fill[clay!70!night,draw=gold!80!black,line width=1pt,rounded corners=1.5pt](60,30.5)rectangle++(10,5);\node[anchor=base,inner sep=0]at(65,27.6){jasper};
+\node[anchor=north,align=center,inner sep=1mm]at(52,22){\textbf{Breastpiece}, a span square and folded double.\\The Urim and Thummim are kept inside.};
+\end{tikzpicture}
+\end{picturebox}

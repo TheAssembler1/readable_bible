@@ -1,0 +1,54 @@
+% The Readable Bible: 1 Chronicles
+% In Overleaf: New project > Existing project (.zip), then Recompile (pdfLaTeX).
+% Text: Berean Standard Bible, public domain (berean.bible), shortened.
+\documentclass[11pt]{article}
+\usepackage{style/readable}
+\thisbook{1 Chronicles}
+\hypersetup{pdftitle={The Readable Bible: 1 Chronicles}}
+\begin{document}
+\input{front/cover}
+\setcounter{page}{2}
+\input{front/before}
+\bookcontents
+\clearpage
+
+\bookpart{1}{From Adam to the exile}{1--9}
+\input{chapters/01-from-adam-to-israel}
+\input{chapters/02-the-family-of-judah}
+\input{chapters/03-david-s-sons}
+\input{chapters/04-jabez-asks-for-more}
+\input{chapters/05-east-of-the-jordan}
+\input{chapters/06-the-family-of-levi}
+\input{chapters/07-ephraim-mourns-his-sons}
+\input{chapters/08-saul-s-family}
+\input{chapters/09-home-from-babylon}
+
+\bookpart{2}{David becomes king}{10--12}
+\input{chapters/10-the-death-of-saul}
+\input{chapters/11-all-israel-comes-to-david}
+\input{chapters/12-faces-like-lions}
+\input{chapters/13-an-army-to-make-him-king}
+
+\bookpart{3}{The ark}{13--17}
+\input{chapters/14-uzzah-touches-the-ark}
+\input{chapters/15-david-s-fame}
+\input{chapters/16-the-ark-comes-home}
+\input{chapters/17-david-s-song-of-thanks}
+\input{chapters/18-a-house-for-david}
+\input{chapters/19-who-am-i}
+
+\bookpart{4}{Wars and a census}{18--21}
+\input{chapters/20-david-s-wars}
+\input{chapters/21-david-counts-his-army}
+\input{chapters/22-the-threshing-floor}
+
+\bookpart{5}{Ready for the temple}{22--29}
+\input{chapters/23-the-work-solomon-must-do}
+\input{chapters/24-work-for-the-levites}
+\input{chapters/25-the-king-s-men}
+\input{chapters/26-be-strong-and-do-it}
+\input{chapters/27-the-plans-for-the-temple}
+\input{chapters/28-gifts-for-the-temple}
+\input{chapters/29-everything-comes-from-you}
+\input{chapters/30-solomon-becomes-king}
+\end{document}

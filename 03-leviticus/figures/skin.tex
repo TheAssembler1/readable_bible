@@ -1,0 +1,13 @@
+\begin{picturebox}{How the priest decides}{For a swelling, rash or bright spot on the skin}
+\begin{tikzpicture}[font=\sffamily\scriptsize,b/.style={draw=line,fill=sand,rounded corners=3pt,align=center,inner sep=2mm,text width=27mm},u/.style={fill=clay,text=white,rounded corners=8pt,font=\sffamily\bfseries\scriptsize,inner xsep=8pt,inner ysep=4pt},a/.style={->,draw=quiet!70,line width=.7pt},l/.style={text=quiet,inner sep=1mm}]
+\node[b](A)at(0,0){Has the hair turned white, and is it deeper than the skin?};
+\node[b](B)at(46mm,0){Wait seven days.\\Has it spread?};
+\node[b](C)at(92mm,0){Wait seven more.\\Has it spread?};
+\node[u](U)at(46mm,-17mm){Unclean};
+\node[u,fill=sage](K)at(92mm,-17mm){Clean, once his clothes are washed};
+\draw[a](A)--node[l,above]{no}(B);\draw[a](B)--node[l,above]{no}(C);
+\draw[a](A)|-node[l,pos=.75,above]{yes}(U);\draw[a](B)--node[l,right]{yes}(U);
+\draw[a](C)--node[l,right]{no, and it has faded}(K);
+\draw[a](C.south west)--node[l,pos=.55,above left]{yes}(U.north east);
+\end{tikzpicture}
+\end{picturebox}

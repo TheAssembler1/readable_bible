@@ -1,0 +1,6 @@
+\begin{picturebox}{Who the psalms are linked to}{Names in the lines that come before the psalms. Counts are for all 150, including those left out here}
+\begin{tikzpicture}[x=1.15mm,y=-5.6mm,font=\sffamily\footnotesize]
+\foreach \n/\v/\c[count=\i] in {David/73/clay,Asaph/12/sage,The sons of Korah/11/sage,Solomon/2/sage,Moses/1/sage,Ethan/1/sage,No name given/50/quiet!45}{
+  \node[anchor=east]at(-1,\i){\n};\fill[\c](0,\i-.33)rectangle(\v,\i+.33);\node[anchor=west]at(\v,\i){\v};}
+\end{tikzpicture}
+\end{picturebox}

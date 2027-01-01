@@ -1,0 +1,41 @@
+% The Readable Bible: Nehemiah
+% In Overleaf: New project > Existing project (.zip), then Recompile (pdfLaTeX).
+% Text: Berean Standard Bible, public domain (berean.bible), shortened.
+\documentclass[11pt]{article}
+\usepackage{style/readable}
+\thisbook{Nehemiah}
+\hypersetup{pdftitle={The Readable Bible: Nehemiah}}
+\begin{document}
+\input{front/cover}
+\setcounter{page}{2}
+\input{front/before}
+\bookcontents
+\clearpage
+
+\bookpart{1}{Rebuilding the wall}{1--7}
+\input{chapters/01-bad-news-from-jerusalem}
+\input{chapters/02-a-sad-face-before-the-king}
+\input{chapters/03-a-night-ride-around-the-wall}
+\input{chapters/04-side-by-side-on-the-wall}
+\input{chapters/05-if-even-a-fox-were-to-climb-up}
+\input{chapters/06-working-with-one-hand}
+\input{chapters/07-sold-by-their-own-brothers}
+\input{chapters/08-the-governor-s-table}
+\input{chapters/09-five-messages-and-a-trap}
+\input{chapters/10-fifty-two-days}
+\input{chapters/11-a-large-city-with-few-people}
+
+\bookpart{2}{Back to the Law}{8--10}
+\input{chapters/12-ezra-reads-the-law}
+\input{chapters/13-a-week-in-booths}
+\input{chapters/14-the-people-confess}
+\input{chapters/15-a-promise-in-writing}
+
+\bookpart{3}{A living city}{11--13}
+\input{chapters/16-one-in-ten-moves-to-jerusalem}
+\input{chapters/17-two-choirs-on-the-wall}
+\input{chapters/18-storerooms-and-an-old-law}
+\input{chapters/19-tobiah-s-room-in-the-temple}
+\input{chapters/20-shut-the-gates}
+\input{chapters/21-marriages-with-foreigners}
+\end{document}

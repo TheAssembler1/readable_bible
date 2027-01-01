@@ -1,0 +1,10 @@
+\begin{picturebox}{The seventy who went to Egypt}{The totals are the Bible's own.}
+\newcommand{\kid}[2]{\textbf{#1}\enspace{\color{quiet}#2}\\[1.5pt]}
+\begin{tikzpicture}[font=\sffamily\scriptsize,b/.style={draw=line,fill=sand,rounded corners=3pt,text width=57mm,align=left,inner sep=2.4mm,anchor=north},h/.style={text=white,rounded corners=8pt,font=\sffamily\bfseries\footnotesize,inner xsep=8pt}]
+\node[b](L)at(-32mm,0){\kid{Reuben}{Hanoch, Pallu, Hezron, Carmi}\kid{Simeon}{Jemuel, Jamin, Ohad, Jachin, Zohar, Shaul}\kid{Levi}{Gershon, Kohath, Merari}\kid{Judah}{Er and Onan (who died in Canaan), Shelah, Zerah, Perez (Hezron, Hamul)}\kid{Issachar}{Tola, Puvah, Job, Shimron}\kid{Zebulun}{Sered, Elon, Jahleel}\kid{Dinah}{}};
+\node[b](R)at(32mm,0){\kid{Joseph}{Manasseh, Ephraim}\kid{Benjamin}{Bela, Becher, Ashbel, Gera, Naaman, Ehi, Rosh, Muppim, Huppim, Ard}};
+\node[b](Z)at($(L.south)+(0,-11mm)$){\kid{Gad}{Ziphion, Haggi, Shuni, Ezbon, Eri, Arodi, Areli}\kid{Asher}{Imnah, Ishvah, Ishvi, Serah, Beriah (Heber, Malchiel)}};
+\node[b](B)at($(R.south)+(0,-11mm)$){\kid{Dan}{Hushim}\kid{Naphtali}{Jahzeel, Guni, Jezer, Shillem}};
+\foreach \n/\c/\t in {L/clay/{Leah, 33},R/sage/{Rachel, 14},Z/{gold!85!black}/{Zilpah, 16},B/sky/{Bilhah, 7}}\node[h,fill=\c,anchor=south]at($(\n.north)+(0,.8mm)$){\t};
+\end{tikzpicture}
+\end{picturebox}

@@ -1,0 +1,22 @@
+\begin{picturebox}{The temple from above}{Sizes in cubits. The building is 30 cubits high. The places of the furniture are best guesses.}
+\begin{tikzpicture}[x=1.3mm,y=1.3mm,font=\sffamily\scriptsize]
+\fill[sage!30](-5,-5)rectangle(60,0) (-5,20)rectangle(60,25) (-5,0)rectangle(0,20);
+\fill[gold!75](0,0)rectangle(20,20);\fill[gold!28](20,0)rectangle(60,20);\fill[sand!60!line](60,0)rectangle(70,20);
+\draw[night,line width=1.4pt](60,8)--(60,0)--(0,0)--(0,20)--(60,20)--(60,12) (20,0)--(20,8) (20,12)--(20,20);
+\draw[night,line width=.7pt](60,-5)--(-5,-5)--(-5,25)--(60,25) (60,0)--(60,-5) (60,20)--(60,25);
+\draw[night,line width=1.4pt](60,0)--(70,0) (60,20)--(70,20);
+\foreach \y in {5,15}{\fill[night](4,\y)ellipse(1 and 1.3);\draw[night,line width=1pt](4,\y-4.8)--(4,\y+4.8);}
+\filldraw[fill=clay,draw=clay](2.8,9.1)rectangle(5.2,10.9);\node[anchor=west,text=clay,inner sep=1mm]at(5.4,10){\textbf{ark}};
+\node[anchor=west,align=left,font=\sffamily\tiny,inner sep=.8mm]at(5.2,16){two cherubim,\\wings 10 wide};
+\node[align=center,font=\sffamily\tiny]at(12.6,4){\textbf{Most Holy Place}\\20 $\times$ 20};
+\node[align=center]at(43,10){\textbf{Main hall}\\40 $\times$ 20};
+\foreach \y in {3.5,16.5}{\foreach \i in {0,...,4}{\fill[gold!80!black](23+2.6*\i,\y)circle(.7);}\node[anchor=west,font=\sffamily\tiny,inner sep=1mm]at(34.5,\y){five lampstands};}
+\fill[gold!80!black](22.5,9)rectangle(24.5,11);\node[anchor=west,font=\sffamily\tiny,inner sep=.6mm]at(24.6,10){altar};
+\node[align=center,rotate=90]at(64.6,10){\textbf{Portico}, 10 $\times$ 20};
+\node at(27.5,22.5){Side rooms on three floors};
+\fill[clay](72,4.5)circle(1)(72,15.5)circle(1);\node[anchor=west,inner sep=1.6mm]at(72.5,4.5){\textbf{Jachin}};\node[anchor=west,inner sep=1.6mm]at(72.5,15.5){\textbf{Boaz}};
+\foreach \y in {-9.5,29.5}{\foreach \i in {0,...,4}{\filldraw[fill=clay!45,draw=clay](18+7*\i,\y-2)rectangle(22+7*\i,\y+2);}\node[anchor=east,inner sep=1.5mm]at(18,\y){five stands};}
+\filldraw[fill=sky!60,draw=sky](72,-9)circle(5);\node[align=center,text=white]at(72,-9){\textbf{the}\\\textbf{Sea}};
+\draw[quiet,->](82,24)--(82,29)node[above,inner sep=.5mm]{north};
+\end{tikzpicture}
+\end{picturebox}

@@ -1,0 +1,21 @@
+\newcommand{\branch}[3]{% length, angle, depth
+  \draw[gold!80!sand,line width=#3*#3*.075mm+.2mm](0,0)--(0,#1mm);
+  \begin{scope}[shift={(0,#1mm)}]
+  \ifnum#3>0
+    \pgfmathsetmacro{\nl}{#1*.79}\pgfmathtruncatemacro{\nd}{#3-1}
+    \begin{scope}[rotate=#2]\edef\n{\noexpand\branch{\nl}{23}{\nd}}\n\end{scope}
+    \begin{scope}[rotate=-#2-3]\edef\n{\noexpand\branch{\nl}{26}{\nd}}\n\end{scope}
+  \else\fill[sand](0,0)circle(.8mm);\fi
+  \end{scope}}
+\begin{titlepage}
+\newcommand{\coverart}{%
+\fill[night](0,0)rectangle(177.8mm,254mm);
+\begin{scope}[shift={(88.9mm,33mm)},line cap=round]
+\branch{27}{24}{6}
+\end{scope}
+\draw[gold,line width=.6pt](43.9mm,33mm)--(133.9mm,33mm);
+\node[text=sand,align=center]at(88.9mm,212mm){\fontsize{40}{44}\selectfont The Readable\\[4pt]\fontsize{40}{44}\selectfont Bible};
+\node[text=gold!70!sand,font=\sffamily\small]at(88.9mm,186mm){\textls[60]{Esther}};
+}
+\fullpage{\coverart}\null
+\end{titlepage}

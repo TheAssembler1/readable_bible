@@ -1,0 +1,118 @@
+% The look of the Readable Bible. Change a color or font here and every page follows.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{style/readable}[2026/12/31 Readable Bible style]
+\RequirePackage[T1]{fontenc}
+\RequirePackage[utf8]{inputenc}
+\RequirePackage[paperwidth=7in,paperheight=10in,top=18mm,bottom=17mm,left=20mm,right=20mm,headsep=5mm,footskip=9mm]{geometry}
+\RequirePackage[lining]{ebgaramond}
+\RequirePackage[defaultsans,scale=.86]{lato}
+\RequirePackage[protrusion=true,expansion=false]{microtype}
+\RequirePackage{xcolor,colortbl,tikz,forest,lettrine,tabularx,booktabs,array,enumitem,fancyhdr,titlesec,needspace,ragged2e}
+\usetikzlibrary{calc}
+\RequirePackage[colorlinks=true,urlcolor=clay,linkcolor=ink]{hyperref}
+
+% ---- colors
+\definecolor{night}{HTML}{16263B}
+\definecolor{ink}{HTML}{22303F}
+\definecolor{quiet}{HTML}{66707A}
+\definecolor{gold}{HTML}{C9963B}
+\definecolor{clay}{HTML}{A84E32}
+\definecolor{sage}{HTML}{5F7F68}
+\definecolor{sky}{HTML}{4B7595}
+\definecolor{sand}{HTML}{F6F0E4}
+\definecolor{line}{HTML}{D9CFBC}
+
+\color{ink}
+\linespread{1.05}
+\setlength{\parindent}{4.5mm}\setlength{\parskip}{0pt plus .3pt}
+\setlist[itemize]{leftmargin=1.2em,itemsep=2pt,topsep=2pt,label={\color{gold}\textbullet}}
+\setlist[enumerate]{leftmargin=1.7em,itemsep=4pt,topsep=2pt,label={\sffamily\bfseries\color{clay}\arabic*}}
+
+% ---- headings
+\titleformat{\section}[block]{\needspace{8\baselineskip}\fontsize{23}{26}\selectfont\color{night}}{}{0pt}{}[\vspace{3pt}{\color{gold}\hrule height 1.2pt width 16mm}]
+\titlespacing*{\section}{0pt}{0pt}{11pt}
+\titleformat{\subsection}{\sffamily\bfseries\large\color{clay}}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{12pt}{3pt}
+
+% ---- running head and page number
+\newcommand{\runninghead}{The Readable Bible}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyhead[C]{\sffamily\scriptsize\color{quiet}\textls[90]{\MakeUppercase{\runninghead}}}
+\fancyfoot[C]{\sffamily\footnotesize\color{quiet}\thepage}
+
+% ---- Bible page parts
+% \passage{Genesis 5}{From Adam to Noah}
+% \opening{I}{n the beginning} : large first letter
+\newcommand{\opening}[2]{\noindent\lettrine[lines=2,findent=3pt,nindent=0pt]{\color{clay}#1}{#2}}
+% \Lord : small capitals, as in printed Bibles
+\newcommand{\Lord}{\textsc{Lord}}
+% \bridge{...} : our own words, never mistaken for the Bible's
+\newcommand{\bridge}[1]{\par\vspace{2pt}{\sffamily\small\color{sky}\leftskip=5mm\rightskip=5mm\noindent #1\par}\vspace{2pt}}
+% \begin{picturebox}{title}{note} ... \end{picturebox}
+% a picture that doesn't fit moves to the top of the next page and the text fills the space
+\newenvironment{picturebox}[2]{\begin{figure}[!htb]\centering{\sffamily\bfseries\small\color{night}#1}\\{\sffamily\scriptsize\color{quiet}#2}\\[4pt]}{\end{figure}}
+\setlength{\intextsep}{7pt plus 2pt}\setlength{\textfloatsep}{8pt plus 3pt}\setlength{\floatsep}{8pt}
+\renewcommand{\topfraction}{.9}\renewcommand{\textfraction}{.08}\renewcommand{\floatpagefraction}{.85}
+
+% ---- tags used in the plan's tables
+\newcommand{\tagbox}[2]{\tikz[baseline=(t.base)]\node[fill=#1,text=white,rounded corners=2pt,inner xsep=4pt,inner ysep=2pt,minimum width=13mm,font=\sffamily\bfseries\scriptsize](t){#2};}
+\newcommand{\keep}{\tagbox{sage}{Keep}}
+\newcommand{\trim}{\tagbox{gold!85!black}{Trim}}
+\newcommand{\pic}{\tagbox{sky}{Picture}}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcommand{\thd}[1]{{\sffamily\bfseries\footnotesize\color{quiet}#1}}
+\arrayrulecolor{line}
+
+% ---- family trees
+\forestset{family/.style={for tree={font=\sffamily\footnotesize,align=center,rounded corners=3pt,draw=line,line width=.7pt,fill=sand,text=ink,
+  inner xsep=5pt,inner ysep=4pt,edge={draw=quiet!70,line width=.7pt},parent anchor=south,child anchor=north,l sep=6mm,s sep=4mm,
+  edge path={\noexpand\path[\forestoption{edge}](!u.parent anchor)--+(0,-3mm)-|(.child anchor)\forestoption{edge label};}}},
+  main/.style={fill=night,text=white,draw=night,font=\sffamily\bfseries\small},
+  mother/.style={fill=#1,draw=#1,text=white,rounded corners=8pt,font=\sffamily\bfseries\scriptsize,inner xsep=7pt}}
+
+% ---- parts added for Genesis
+\usetikzlibrary{decorations.markings}
+\newcommand{\Godname}{\textsc{God}}
+% passages flow one after another. One line: title on the left, chapter on the right, thin rule under both
+\newif\ifafterpart
+\newcommand{\passage}[2]{\par\ifafterpart\nobreak\vspace{5pt}\else\Needspace{5\baselineskip}\vspace{11pt plus 4pt minus 2pt}\fi\global\afterpartfalse
+  \phantomsection\addcontentsline{toc}{subsection}{\texorpdfstring{\makebox[12mm][l]{\sffamily\footnotesize\color{quiet}\tocref{#1}}#2}{#1: #2}}%
+  \markright{#1}{\noindent\fontsize{16}{18}\selectfont\color{night}\strut#2\hfill{\sffamily\bfseries\scriptsize\color{clay}\textls[80]{\MakeUppercase{#1}}}\par}%
+  \nobreak{\color{gold}\hrule height .6pt}\nobreak\vspace{5pt}\@afterheading}
+% \thisbook{Genesis} in main.tex: the book's name, for the part bars and the contents page
+\newcommand{\bookname}{}\newcommand{\thisbook}[1]{\renewcommand{\bookname}{#1}\def\tocref##1{\tocrefx##1\relax}\def\tocrefx#1 ##1\relax{##1}}
+\fancyhead[C]{\sffamily\scriptsize\color{quiet}\textls[90]{\MakeUppercase{\rightmark}}}
+% poetry
+\newenvironment{poem}{\par\vspace{2pt}\begingroup\RaggedRight\parindent=0pt}{\par\endgroup\vspace{2pt}}
+\newcommand{\qa}{\par\hangindent=14mm\hangafter=1\hspace*{6mm}}
+\newcommand{\qb}{\par\nopagebreak\hangindent=18mm\hangafter=1\hspace*{10mm}}
+\newcommand{\son}[1]{\par\Needspace{4\baselineskip}\vspace{2pt}{\noindent\sffamily\bfseries\small\color{clay}\hspace*{6mm}#1}\par\nopagebreak\vspace{-2pt}}
+% \openingshort : the same, for an opening of one or two lines
+\newcommand{\openingshort}[2]{\noindent{\fontsize{18}{13}\selectfont\color{clay}#1}\textsc{#2}}
+% margin threads
+% \thread{name}{this place}{next place}: the note gives the page of the next one
+\newcommand{\thread}[3]{\marginpar{\RaggedRight\hspace{0pt}\sffamily\fontsize{6.6}{8.5}\selectfont\color{sage}\phantomsection\label{#1#2}\textbf{#1}\\\threadnext{#1}{#3}}}
+\newcommand{\threadnext}[2]{\def\tmpa{#2}\def\tmpb{end}\ifx\tmpa\tmpb last one\else next: page \pageref*{#1#2}\fi}
+\setlength{\marginparwidth}{15mm}\setlength{\marginparsep}{2.5mm}
+% \fullpage{drawing} : draws behind this page, measured from its bottom left corner
+\newcommand{\fullpage}[1]{\AddToHookNext{shipout/background}{\put(0,-\paperheight){\begin{tikzpicture}[overlay]#1\end{tikzpicture}}}}
+% part divider: one navy bar in the running text, never a new page
+\newcommand{\bookpart}[3]{\par\Needspace{10\baselineskip}\vspace{14pt plus 5pt minus 3pt}\phantomsection\addcontentsline{toc}{section}{#2}%
+  \noindent\begin{tikzpicture}\fill[night](0,0)rectangle(\textwidth,9mm);
+  \node[anchor=west,text=gold!70!sand,font=\sffamily\scriptsize]at(3mm,4.5mm){\textls[120]{\MakeUppercase{Part #1}}};
+  \node[text=sand]at(.5\textwidth,4.5mm){\fontsize{17}{19}\selectfont #2};
+  \node[anchor=east,text=sand!80!night,font=\sffamily\scriptsize]at(\textwidth-3mm,4.5mm){\bookname{} #3};\end{tikzpicture}\par\nobreak\global\afterparttrue}
+% rounded mother names and sons in the trees
+\forestset{small/.style={for tree={font=\sffamily\scriptsize,inner xsep=3.5pt,inner ysep=3pt,s sep=2.2mm,l sep=5mm}}}
+\setcounter{tocdepth}{2}
+\RequirePackage{tocloft}
+\renewcommand{\cftsecfont}{\large\color{night}}\renewcommand{\cftsecpagefont}{\sffamily\small\color{quiet}}
+\renewcommand{\cftsubsecfont}{\small}\renewcommand{\cftsubsecpagefont}{\sffamily\footnotesize\color{quiet}}
+\setlength{\cftsubsecindent}{0pt}\setlength{\cftbeforesecskip}{6pt}\setlength{\cftbeforesubsecskip}{0pt}
+\renewcommand{\cftsubsecleader}{\hfill}\renewcommand{\cftsecleader}{\hfill}
+\renewcommand{\contentsname}{Contents}
+\emergencystretch=1.5em \widowpenalty=9000 \clubpenalty=9000
+% contents in two columns, on the same page as the reading notes
+\RequirePackage{multicol}\setlength{\columnsep}{9mm}
+\newcommand{\bookcontents}{\subsection*{Contents}\begin{multicols}{2}\raggedcolumns\parindent=0pt\@starttoc{toc}\end{multicols}}

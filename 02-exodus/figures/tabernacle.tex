@@ -1,0 +1,35 @@
+\begin{picturebox}{The tent and its courtyard}{Seen from above, to scale. A cubit is about 18 inches. The width of the tent and its place in the yard are best guesses.}
+\begin{tikzpicture}[x=1.24mm,y=1.24mm,font=\sffamily\scriptsize,ld/.style={quiet,line width=.5pt},lb/.style={align=center,inner sep=1mm}]
+% 1 unit = 1 cubit. West is left, the gate faces east
+\fill[sand](0,0)rectangle(100,50);
+\draw[night,line width=1.6pt](100,15)--(100,0)--(0,0)--(0,50)--(100,50)--(100,35);
+\draw[clay,line width=1.6pt,dash pattern=on 3pt off 1.5pt](100,15)--(100,35);
+% the tent
+\fill[gold!30](10,20)rectangle(20,30);\fill[white](20,20)rectangle(40,30);
+\draw[gold!80!black,line width=1.6pt](40,20)--(10,20)--(10,30)--(40,30);
+\draw[clay,line width=1.2pt](20,20)--(20,30);\draw[clay,line width=1.2pt,dash pattern=on 2pt off 1pt](40,20)--(40,30);
+% furniture
+\fill[gold!85!black](14.25,23.75)rectangle(15.75,26.25);
+\fill[gold!85!black](21.5,24.5)rectangle(22.5,25.5);
+\fill[gold!85!black](29,27.6)rectangle(31,28.6);
+\fill[gold!85!black](30,21.8)circle(.8);
+\fill[sky](52,25)circle(1.3);
+\fill[clay](65,22.5)rectangle(70,27.5);
+% labels
+\draw[ld](15,26.4)--(15,37);\node[lb,anchor=south]at(15,37){\textbf{The ark}\\2½ by 1½ by 1½ cubits};
+\draw[ld](30.4,28.8)--(39,37);\node[lb,anchor=south]at(41,37){\textbf{Table} for the bread\\2 by 1 by 1½ cubits};
+\draw[ld](22,24.3)--(17,11);\node[lb,anchor=north]at(14,11){\textbf{Incense altar}\\1 by 1 by 2 cubits};
+\draw[ld](30.3,20.9)--(38,11);\node[lb,anchor=north]at(41,11){\textbf{Lampstand}\\seven lamps, one talent\\of pure gold};
+\node[lb,anchor=west,text=clay]at(40.4,31.5){Entrance};
+\draw[ld,clay](20,30.2)--(24,33.2);\node[lb,anchor=west,text=clay,inner sep=.4mm]at(24.2,33.6){Veil};
+\draw[ld](52,23.5)--(55.5,17);\node[lb,anchor=north]at(57,17){\textbf{Basin}, made from\\the women’s mirrors};
+\draw[ld](67.5,27.7)--(67.5,31.5);\node[lb,anchor=south]at(67.5,31.5){\textbf{Bronze altar}\\5 by 5 by 3 cubits};
+\node[lb,anchor=east,text=clay]at(99,25){\textbf{Gate}\\20 cubits};
+\node[lb,anchor=north,text=night]at(50,49.5){Linen curtains on posts, 5 cubits high};
+\node[lb,text=night]at(50,-2.4){100 cubits};\node[lb,text=night,rotate=90]at(-2.4,25){50 cubits};
+\node[lb,text=quiet]at(-2.6,-2.6){\textbf{West}};\node[lb,text=quiet]at(98,-2.6){\textbf{East}};
+% key
+\node[anchor=north west,align=left,inner sep=0]at(0,-6){\textcolor{gold!30}{\rule{3mm}{2.2mm}}\enspace\textbf{Most Holy Place}, behind the veil\hspace{7mm}\fcolorbox{gold!80!black}{white}{\rule{0pt}{1.2mm}\rule{1.6mm}{0pt}}\enspace\textbf{Holy Place}, where the priests serve\\[3pt]
+\textbf{The tent:} gold-covered frames 10 cubits high, 30 cubits long in all. \textbf{Its roof, from the inside out:} linen in blue, purple\\and scarlet with cherubim, then goat hair, then ram skins dyed red, then fine leather.};
+\end{tikzpicture}
+\end{picturebox}

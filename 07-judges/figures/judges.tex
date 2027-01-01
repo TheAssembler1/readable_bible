@@ -1,0 +1,14 @@
+\begin{picturebox}{After Gideon, the land has no more years of rest}{Twelve judges in order. Left: the enemy, and the years Israel was oppressed. Right: the years that followed.}
+\begin{tikzpicture}[x=.62mm,y=-5.6mm,font=\sffamily\footnotesize]
+% name / enemy / years oppressed / years after / color
+\foreach \n/\e/\o/\r/\c [count=\i from 0] in {Othniel/Aram/8/40/sage,Ehud/Moab/18/80/sage,Shamgar/Philistines/0/0/sage,Deborah/Canaan/20/40/sage,Gideon/Midian/7/40/sage,
+  Tola//0/23/gold,Jair//0/22/gold,Jephthah/Ammon/18/6/gold,Ibzan//0/7/gold,Elon//0/10/gold,Abdon//0/8/gold,Samson/Philistines/40/20/gold}{
+  \node at(0,\i){\n};
+  \ifnum\o>0 \fill[clay,rounded corners=1.5pt](-14,\i-.33)rectangle(-14-\o,\i+.33);\node[anchor=east]at(-15-\o,\i){\e\enspace\textbf{\o}};
+  \else\node[anchor=east]at(-13,\i){\e};\fi
+  \ifnum\r>0 \fill[\c,rounded corners=1.5pt](14,\i-.33)rectangle(14+\r,\i+.33);\node[anchor=west,font=\sffamily\bfseries\footnotesize]at(15+\r,\i){\r};\fi}
+\node[anchor=west,font=\sffamily\scriptsize]at(58,7){\tikz\fill[clay](0,0)rectangle(3mm,2mm);\enspace Oppressed};
+\node[anchor=west,font=\sffamily\scriptsize]at(58,8){\tikz\fill[sage](0,0)rectangle(3mm,2mm);\enspace The land had rest};
+\node[anchor=west,font=\sffamily\scriptsize]at(58,9){\tikz\fill[gold](0,0)rectangle(3mm,2mm);\enspace Judged Israel};
+\end{tikzpicture}
+\end{picturebox}

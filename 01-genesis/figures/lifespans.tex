@@ -1,0 +1,13 @@
+\begin{picturebox}{Methuselah's last year is the year of the flood}{Years counted from Adam. Each bar runs from birth to death.}
+\begin{tikzpicture}[x=.0485mm,y=-6.1mm,font=\sffamily\footnotesize]
+\foreach \t in {0,500,1000,1500,2000}{\draw[line](\t,-.6)--(\t,9.6);\node[text=quiet,font=\sffamily\scriptsize]at(\t,10.1){\t};}
+% name / birth / length of life / color
+\foreach \n/\b/\l/\c [count=\i from 0] in {Adam/0/930/sage,Seth/130/912/sage,Enosh/235/905/sage,Kenan/325/910/sage,Mahalalel/395/895/sage,
+  Jared/460/962/sage,Enoch/622/365/gold,Methuselah/687/969/clay,Lamech/874/777/sage,Noah/1056/950/sky}{
+  \fill[\c,rounded corners=1.5pt](\b,\i-.33)rectangle(\b+\l,\i+.33);
+  \node[anchor=east]at(-30,\i){\n};
+  \node[text=white,font=\sffamily\bfseries\scriptsize]at(\b+\l/2,\i){\l};}
+\draw[clay,dashed,line width=.8pt](1656,-.75)--(1656,9.6);
+\node[clay,font=\sffamily\bfseries\scriptsize]at(1656,-1.05){The flood, 1656};
+\end{tikzpicture}
+\end{picturebox}

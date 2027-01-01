@@ -1,0 +1,37 @@
+% The Readable Bible: Esther
+% In Overleaf: New project > Existing project (.zip), then Recompile (pdfLaTeX).
+% Text: Berean Standard Bible, public domain (berean.bible), shortened.
+\documentclass[11pt]{article}
+\usepackage{style/readable}
+\thisbook{Esther}
+\hypersetup{pdftitle={The Readable Bible: Esther}}
+\begin{document}
+\input{front/cover}
+\setcounter{page}{2}
+\input{front/before}
+\bookcontents
+\clearpage
+
+\bookpart{1}{A new queen}{1--2}
+\input{chapters/01-a-feast-of-180-days}
+\input{chapters/02-the-queen-loses-her-crown}
+\input{chapters/03-the-search-for-a-new-queen}
+\input{chapters/04-esther-becomes-queen}
+\input{chapters/05-mordecai-saves-the-king}
+
+\bookpart{2}{Haman's plot}{3--5}
+\input{chapters/06-mordecai-will-not-bow}
+\input{chapters/07-a-day-to-destroy-the-jews}
+\input{chapters/08-for-such-a-time-as-this}
+\input{chapters/09-the-king-holds-out-his-scepter}
+\input{chapters/10-haman-builds-a-gallows}
+
+\bookpart{3}{The plot turns back}{6--10}
+\input{chapters/11-the-king-cannot-sleep}
+\input{chapters/12-haman-is-exposed}
+\input{chapters/13-esther-begs-for-her-people}
+\input{chapters/14-the-second-decree}
+\input{chapters/15-the-day-arrives}
+\input{chapters/16-the-feast-of-purim}
+\input{chapters/17-second-only-to-the-king}
+\end{document}

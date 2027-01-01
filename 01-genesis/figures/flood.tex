@@ -1,0 +1,10 @@
+\begin{picturebox}{A year and ten days on the water}{Dates count from Noah's six hundredth year.}
+\begin{tikzpicture}[x=9.1mm,font=\sffamily\scriptsize]
+\fill[sky!25](2.55,-.13)rectangle(7.55,.13);\fill[sky](2.55,-.13)rectangle(3.88,.13);
+\fill[sage!30](7.55,-.13)rectangle(14.88,.13);
+\foreach \x/\d/\t/\s in {2.55/{Month 2, day 17}/{Rain begins.\\It lasts 40 days.}/1,7.55/{Month 7, day 17}/{The ark rests\\on Ararat}/1,10/{Month 10, day 1}/{Mountaintops\\appear}/-1,13/{New year, day 1}/{Noah uncovers\\the ark}/1,14.88/{Month 2, day 27}/{The earth\\is dry}/-1}{
+ \fill[clay](\x,0)circle(1.1mm);\draw[line,line width=.7pt](\x,\s*.18)--(\x,\s*.55);
+ \ifnum\s>0 \node[anchor=south,align=center]at(\x,.55){\textbf{\d}\\\t};\else\node[anchor=north,align=center]at(\x,-.55){\textbf{\d}\\\t};\fi}
+\node[text=sky,anchor=north]at(5.05,-.2){150 days of high water};
+\end{tikzpicture}
+\end{picturebox}

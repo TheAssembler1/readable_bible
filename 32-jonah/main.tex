@@ -1,0 +1,21 @@
+% The Readable Bible: Jonah
+% In Overleaf: New project > Existing project (.zip), then Recompile (pdfLaTeX).
+% Text: Berean Standard Bible, public domain (berean.bible), shortened.
+\documentclass[11pt]{article}
+\usepackage{style/readable}
+\thisbook{Jonah}
+\hypersetup{pdftitle={The Readable Bible: Jonah}}
+\begin{document}
+\input{front/cover}
+\setcounter{page}{2}
+\input{front/before}
+\bookcontents
+\input{figures/prophets}
+\clearpage
+
+\input{chapters/01-jonah-runs-away}
+\input{chapters/02-the-storm}
+\input{chapters/03-inside-the-fish}
+\input{chapters/04-nineveh-believes-god}
+\input{chapters/05-should-i-not-care}
+\end{document}

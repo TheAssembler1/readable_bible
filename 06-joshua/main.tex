@@ -1,0 +1,44 @@
+% The Readable Bible: Joshua
+% In Overleaf: New project > Existing project (.zip), then Recompile (pdfLaTeX).
+% Text: Berean Standard Bible, public domain (berean.bible), shortened.
+\documentclass[11pt]{article}
+\usepackage{style/readable}
+\thisbook{Joshua}
+\hypersetup{pdftitle={The Readable Bible: Joshua}}
+\begin{document}
+\input{front/cover}
+\setcounter{page}{2}
+\input{front/before}
+\bookcontents
+\clearpage
+
+\bookpart{1}{Crossing over}{1--5}
+\input{chapters/01-be-strong-and-courageous}
+\input{chapters/02-rahab-and-the-spies}
+\input{chapters/03-across-the-jordan}
+\input{chapters/04-twelve-stones}
+\input{chapters/05-a-new-start-at-gilgal}
+
+\bookpart{2}{The war for the land}{5--12}
+\input{chapters/06-the-walls-of-jericho}
+\input{chapters/07-achan-s-secret}
+\input{chapters/08-the-ambush-at-ai}
+\input{chapters/09-the-law-read-aloud}
+\input{chapters/10-the-trick-of-the-gibeonites}
+\input{chapters/11-the-day-the-sun-stood-still}
+\input{chapters/12-war-in-the-north}
+
+\bookpart{3}{Dividing the land}{13--21}
+\input{chapters/13-old-and-not-finished}
+\input{chapters/14-caleb-asks-for-the-hill-country}
+\input{chapters/15-room-for-joseph-s-tribes}
+\input{chapters/16-seven-tribes-still-waiting}
+\input{chapters/17-cities-of-refuge}
+\input{chapters/18-every-promise-kept}
+
+\bookpart{4}{Staying faithful}{22--24}
+\input{chapters/19-the-altar-by-the-jordan}
+\input{chapters/20-joshua-s-farewell}
+\input{chapters/21-choose-this-day}
+\input{chapters/22-three-graves}
+\end{document}

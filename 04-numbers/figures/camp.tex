@@ -1,0 +1,8 @@
+\begin{picturebox}{The camp}{Each tribe with its number of fighting men, 603,550 in all. North is at the top. The Levites camp closest to the tent.}
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\scriptsize,t/.style={draw=line,fill=sand,rounded corners=3pt,inner sep=2mm},l/.style={fill=sage,text=white,rounded corners=3pt,inner sep=1.5mm,align=center}]
+\node[fill=night,text=sand,rounded corners=2pt,align=center,minimum width=25mm,minimum height=13mm,font=\sffamily\bfseries\footnotesize](T)at(0,0){Tent of\\Meeting};
+\node[l,anchor=west]at(15,0){Moses, Aaron\\and his sons};\node[l,anchor=east]at(-15,0){Gershonites};\node[l,anchor=north]at(0,-9){Kohathites};\node[l,anchor=south]at(0,9){Merarites};
+\node[t]at(0,28){\begin{tabular}{@{}l@{\hspace{3mm}}r@{}}\textbf{Dan}&62,700\\\textbf{Asher}&41,500\\\textbf{Naphtali}&53,400\\\multicolumn{2}{@{}l@{}}{\color{clay}\textbf{Marches last}}\end{tabular}};\node[t]at(0,-28){\begin{tabular}{@{}l@{\hspace{3mm}}r@{}}\textbf{Reuben}&46,500\\\textbf{Simeon}&59,300\\\textbf{Gad}&45,650\\\multicolumn{2}{@{}l@{}}{\color{clay}\textbf{Marches second}}\end{tabular}};\node[t,anchor=west]at(39,0){\begin{tabular}{@{}l@{\hspace{3mm}}r@{}}\textbf{Judah}&74,600\\\textbf{Issachar}&54,400\\\textbf{Zebulun}&57,400\\\multicolumn{2}{@{}l@{}}{\color{clay}\textbf{Marches first}}\end{tabular}};\node[t,anchor=east]at(-39,0){\begin{tabular}{@{}l@{\hspace{3mm}}r@{}}\textbf{Ephraim}&40,500\\\textbf{Manasseh}&32,200\\\textbf{Benjamin}&35,400\\\multicolumn{2}{@{}l@{}}{\color{clay}\textbf{Marches third}}\end{tabular}};
+\foreach\x/\y/\n in{0/40/North,0/-40/South,53/12/{East, toward the sunrise},-53/12/West}\node[text=quiet]at(\x,\y){\n};
+\end{tikzpicture}
+\end{picturebox}

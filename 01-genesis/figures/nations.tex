@@ -1,0 +1,10 @@
+\begin{picturebox}{Three brothers, many nations}{Noah's sons and the peoples who came from them, Genesis 10}
+\newcommand{\clan}[2]{\textbf{#1}\ifx\relax#2\relax\else\\{\color{quiet}#2}\fi\\[2.5pt]}
+\begin{tikzpicture}[font=\sffamily\scriptsize,b/.style={draw=line,fill=sand,rounded corners=3pt,text width=37mm,align=left,inner sep=2.2mm,anchor=north}]
+\node[fill=night,text=white,rounded corners=3pt,font=\sffamily\bfseries\small,inner sep=5pt](n)at(0,0){Noah};
+\foreach \x/\c/\m in {-44/sage/Japheth,0/clay/Ham,44/sky/Shem}{\node[fill=\c,text=white,rounded corners=8pt,font=\sffamily\bfseries\footnotesize,inner xsep=8pt](\m)at(\x mm,-13mm){\m};\draw[quiet!70](n.south)--(0,-6.5mm)-|(\m.north);\draw[quiet!70](\m.south)--(\x mm,-19mm);}
+\node[b]at(-44mm,-19mm){\clan{Gomer}{Ashkenaz, Riphath, Togarmah}\clan{Javan}{Elishah, Tarshish, the Kittites, the Rodanites}\clan{Magog, Madai, Tubal, Meshech, Tiras}{}};
+\node[b]at(0,-19mm){\clan{Cush}{Seba, Havilah, Sabtah, Sabteca, Raamah (Sheba, Dedan), Nimrod}\clan{Mizraim}{Ludites, Anamites, Lehabites, Naphtuhites, Pathrusites, Casluhites (the Philistines came from them), Caphtorites}\clan{Canaan}{Sidon, Hittites, Jebusites, Amorites, Girgashites, Hivites, Arkites, Sinites, Arvadites, Zemarites, Hamathites}\clan{Put}{}};
+\node[b]at(44mm,-19mm){\clan{Arphaxad}{Shelah, then Eber, whose sons are Peleg and Joktan}\clan{Joktan}{Almodad, Sheleph, Hazarmaveth, Jerah, Hadoram, Uzal, Diklah, Obal, Abimael, Sheba, Ophir, Havilah, Jobab}\clan{Aram}{Uz, Hul, Gether, Mash}\clan{Elam, Asshur, Lud}{}};
+\end{tikzpicture}
+\end{picturebox}

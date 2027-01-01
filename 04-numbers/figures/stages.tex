@@ -1,0 +1,47 @@
+\begin{picturebox}{Forty-one camps}{Follow the arrows, back and forth, from Rameses to the plains of Moab. Darker boxes mark places where something happens.}
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\fontsize{6.8}{8}\selectfont,s/.style={draw=line,fill=sand,rounded corners=2pt,align=center,text width=20mm,minimum height=7mm,inner sep=.5mm},k/.style={s,fill=night,draw=night,text=white,font=\sffamily\bfseries\fontsize{6.8}{8}\selectfont}]
+\node[k](n0)at(0.0,0.0){Rameses\\{\tiny\mdseries Leaving Egypt}};
+\node[s](n1)at(23.2,0.0){Succoth};
+\node[s](n2)at(46.4,0.0){Etham};
+\node[k](n3)at(69.6,0.0){Pi-hahiroth\\{\tiny\mdseries Through the sea}};
+\node[s](n4)at(92.8,0.0){Marah};
+\node[k](n5)at(116.0,0.0){Elim\\{\tiny\mdseries Twelve springs}};
+\node[s](n6)at(116.0,-9.6){Red Sea};
+\node[s](n7)at(92.8,-9.6){Desert of Sin};
+\node[s](n8)at(69.6,-9.6){Dophkah};
+\node[s](n9)at(46.4,-9.6){Alush};
+\node[k](n10)at(23.2,-9.6){Rephidim\\{\tiny\mdseries No water}};
+\node[k](n11)at(0.0,-9.6){Sinai\\{\tiny\mdseries The first count}};
+\node[k](n12)at(0.0,-19.2){Kibroth-hattaavah\\{\tiny\mdseries The quail}};
+\node[k](n13)at(23.2,-19.2){Hazeroth\\{\tiny\mdseries Miriam}};
+\node[s](n14)at(46.4,-19.2){Rithmah};
+\node[s](n15)at(69.6,-19.2){Rimmon-perez};
+\node[s](n16)at(92.8,-19.2){Libnah};
+\node[s](n17)at(116.0,-19.2){Rissah};
+\node[s](n18)at(116.0,-28.8){Kehelathah};
+\node[s](n19)at(92.8,-28.8){Mount Shepher};
+\node[s](n20)at(69.6,-28.8){Haradah};
+\node[s](n21)at(46.4,-28.8){Makheloth};
+\node[s](n22)at(23.2,-28.8){Tahath};
+\node[s](n23)at(0.0,-28.8){Terah};
+\node[s](n24)at(0.0,-38.4){Mithkah};
+\node[s](n25)at(23.2,-38.4){Hashmonah};
+\node[s](n26)at(46.4,-38.4){Moseroth};
+\node[s](n27)at(69.6,-38.4){Bene-jaakan};
+\node[s](n28)at(92.8,-38.4){Hor-haggidgad};
+\node[s](n29)at(116.0,-38.4){Jotbathah};
+\node[s](n30)at(116.0,-48.0){Abronah};
+\node[s](n31)at(92.8,-48.0){Ezion-geber};
+\node[k](n32)at(69.6,-48.0){Kadesh\\{\tiny\mdseries Water from the rock}};
+\node[k](n33)at(46.4,-48.0){Mount Hor\\{\tiny\mdseries Aaron dies}};
+\node[s](n34)at(23.2,-48.0){Zalmonah};
+\node[s](n35)at(0.0,-48.0){Punon};
+\node[s](n36)at(0.0,-57.6){Oboth};
+\node[s](n37)at(23.2,-57.6){Iye-abarim};
+\node[s](n38)at(46.4,-57.6){Dibon-gad};
+\node[s](n39)at(69.6,-57.6){Almon-diblathaim};
+\node[s](n40)at(92.8,-57.6){Abarim mountains};
+\node[k](n41)at(116.0,-57.6){Plains of Moab\\{\tiny\mdseries The last camp}};
+\foreach\a[evaluate=\a as\b using int(\a+1)]in{0,...,40}\draw[->,quiet!70,line width=.6pt](n\a)--(n\b);
+\end{tikzpicture}
+\end{picturebox}

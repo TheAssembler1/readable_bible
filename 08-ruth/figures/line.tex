@@ -1,0 +1,13 @@
+\begin{picturebox}{From Perez to David}{Read each row from left to right, father to son. Ruth is the mother of Obed.}
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\footnotesize,
+  p/.style={draw=line,fill=sand,line width=.7pt,rounded corners=3pt,minimum width=21mm,minimum height=7mm,inner sep=2pt},
+  m/.style={p,fill=night,draw=night,text=white,font=\sffamily\bfseries\footnotesize},
+  e/.style={draw=quiet!70,line width=.7pt}]
+\foreach \n/\s [count=\i from 0] in {Perez/p,Hezron/p,Ram/p,Amminadab/p,Nahshon/p} \node[\s](a\i)at(\i*27,0){\n};
+\foreach \n/\s [count=\i from 0] in {Salmon/p,Boaz/m,Obed/p,Jesse/p,David/m} \node[\s](b\i)at(\i*27,-15){\n};
+\node[fill=clay,text=white,rounded corners=8pt,font=\sffamily\bfseries\scriptsize,inner xsep=7pt,minimum height=5.5mm](r)at(27,-25){Ruth};
+\foreach \i/\j in {0/1,1/2,2/3,3/4}{\draw[e](a\i)--(a\j);\draw[e](b\i)--(b\j);}
+\draw[e](a4.south)--(108,-7.5)-|(b0.north);
+\draw[e](b1)--(r);\draw[e](r.east)-|(b2.south);
+\end{tikzpicture}
+\end{picturebox}

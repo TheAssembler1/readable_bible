@@ -1,0 +1,53 @@
+% The Readable Bible: Hebrews
+% In Overleaf: New project > Existing project (.zip), then Recompile (pdfLaTeX).
+% Text: Berean Standard Bible, public domain (berean.bible), shortened.
+\documentclass[11pt]{article}
+\usepackage{style/readable}
+\thisbook{Hebrews}
+\hypersetup{pdftitle={The Readable Bible: Hebrews}}
+\begin{document}
+\input{front/cover}
+\setcounter{page}{2}
+\input{front/before}
+\bookcontents
+
+\bookpart{1}{Greater than angels and Moses}{1--4}
+\input{chapters/01-god-has-spoken-by-his-son}
+\input{chapters/02-higher-than-the-angels}
+\input{chapters/03-so-great-a-salvation}
+\input{chapters/04-made-like-his-brothers}
+\input{chapters/05-moses-the-servant-christ-the-son}
+\input{chapters/06-do-not-harden-your-hearts}
+\input{chapters/07-a-rest-still-to-enter}
+\input{chapters/08-the-throne-of-grace}
+
+\bookpart{2}{A priest forever}{5--7}
+\input{chapters/09-called-by-god-as-aaron-was}
+\input{chapters/10-milk-and-solid-food}
+\input{chapters/11-go-on-to-maturity}
+\input{chapters/12-an-anchor-for-the-soul}
+\input{chapters/13-melchizedek-king-and-priest}
+\input{chapters/14-a-priest-forever}
+
+\addtocontents{toc}{\protect\columnbreak}
+
+\bookpart{3}{The new covenant}{8--10}
+\input{chapters/15-a-copy-and-a-shadow}
+\input{chapters/16-a-new-covenant}
+\input{chapters/17-the-earthly-tabernacle}
+\input{chapters/18-once-for-all-by-his-blood}
+\input{chapters/19-one-sacrifice-for-all-time}
+\input{chapters/20-let-us-draw-near}
+\input{chapters/21-do-not-shrink-back}
+
+\bookpart{4}{By faith}{11--13}
+\input{chapters/22-certain-of-what-we-do-not-see}
+\input{chapters/23-abraham-looks-for-a-city}
+\input{chapters/24-from-isaac-to-rahab}
+\input{chapters/25-the-world-was-not-worthy}
+\input{chapters/26-run-with-endurance}
+\input{chapters/27-a-kingdom-that-cannot-be-shaken}
+\input{chapters/28-continue-in-brotherly-love}
+\input{chapters/29-outside-the-camp}
+\input{chapters/30-grace-be-with-all-of-you}
+\end{document}

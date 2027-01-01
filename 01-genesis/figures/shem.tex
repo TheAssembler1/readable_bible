@@ -1,0 +1,6 @@
+\begin{picturebox}{After the flood, lives grow shorter}{Years lived by each generation from Shem to Abram}
+\begin{tikzpicture}[x=.135mm,y=-5.6mm,font=\sffamily\footnotesize]
+\foreach \n/\l/\c [count=\i from 0] in {Shem/600/sage,Arphaxad/438/sage,Shelah/433/sage,Eber/464/sage,Peleg/239/sage,Reu/239/sage,Serug/230/sage,Nahor/148/sage,Terah/205/sage,Abram/175/clay}{
+ \fill[\c,rounded corners=1.5pt](0,\i-.33)rectangle(\l,\i+.33);\node[anchor=east]at(-8,\i){\n};\node[anchor=west,text=quiet,font=\sffamily\scriptsize]at(\l+4,\i){\l};}
+\end{tikzpicture}
+\end{picturebox}

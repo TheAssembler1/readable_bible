@@ -1,0 +1,9 @@
+\begin{picturebox}{The price of a vowed person}{In shekels of silver. Whoever vows a person to God pays this amount.}
+\begin{tikzpicture}[x=1.35mm,y=1mm,font=\sffamily\scriptsize]
+\foreach \y/\a/\m/\f in {0/1 month to 5 years/5/3,-10/5 to 20 years/20/10,-20/20 to 60 years/50/30,-30/60 years and older/15/10}{
+\node[anchor=east]at(-1,\y){\a};
+\fill[sky](0,\y+.2)rectangle(\m,\y+3.7);\node[anchor=west,inner sep=1mm]at(\m,\y+1.95){\m};
+\fill[sage](0,\y-3.7)rectangle(\f,\y-.2);\node[anchor=west,inner sep=1mm]at(\f,\y-1.95){\f};}
+\fill[sky](40,-30.2)rectangle(43,-27.8);\node[anchor=west,inner sep=1mm]at(43,-29){Male};\fill[sage](52,-30.2)rectangle(55,-27.8);\node[anchor=west,inner sep=1mm]at(55,-29){Female};
+\end{tikzpicture}
+\end{picturebox}
